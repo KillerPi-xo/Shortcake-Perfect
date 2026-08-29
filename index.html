@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcade Floating Title</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+        
+            justify-content: center;
+            align-items: flex start;
+           background-image: url('download (2).jpg');
+            box-sizing: border-box;  
+            padding-top: 50px;     
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat; 
+        }
+
+
+        .floating-title {
+            font-family: 'Press Start 2P', system-ui; 
+            
+            
+            color: #f55997;
+            font-size: 2.5rem; 
+            letter-spacing: -2px;
+            text-transform: none;
+            text-shadow: 0 5px 15px rgb(237, 153, 205); 
+            animation: float 3s ease-in-out infinite;
+        }
+        #overlay-image {
+            position: absolute;
+            top: 130px;
+            left: 350;
+            width: 350px;
+            height: auto;
+            object-fit: cover;
+            z-index: -1; 
+        }
+
+        textarea {
+            position: absolute;
+            top: 250px;
+            left: 550px ;
+        
+        }
+
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px); 
+            }
+            100% {
+                transform: translateY(0px); 
+            }
+        }
+    </style>
+</head>
+<body>
+     <img id="overlay-image" src="z.png" alt="Hiya" class="overlay-image">
+    <div class="container">
+        <h1 class="floating-title">Plan Your Perfect Day <3 </h1>
+        <textarea name="text" ></textarea>
+    </div>
+
+</body>
+</html>
+
+
